@@ -1,0 +1,20 @@
+# Ignora dependências do Composer
+/vendor/
+
+# Ignora variáveis de ambiente e senhas
+.env
+
+# Ignora arquivos de log
+*.log
+
+# Ignora arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignora cache do PHP
+*.cache
+
+# Ignora arquivos temporários do editor
+*.swp
+*.swo
+*.bak
